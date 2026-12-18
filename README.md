@@ -45,34 +45,6 @@ Heart-Risk-Estimator/
 - Python 3.14
 - PowerShell or a terminal
 
-### Installation
-
-Clone the repository.
-
-```powershell
-git clone https://github.com/haseeb-sheikh1/Heart-Risk-Estimator.git
-cd Heart-Risk-Estimator
-```
-
-Create and activate a virtual environment.
-
-```powershell
-python -m venv .venv
-.\.venv\Scripts\Activate.ps1
-```
-
-Install dependencies.
-
-```powershell
-python -m pip install -r requirements.txt
-```
-
-Start the application.
-
-```powershell
-uvicorn api.main:app --reload
-```
-
 Open https://heart-risk-estimator-blush.vercel.app/
 
 ## How It Works
