@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Heart Risk Estimator</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <main>
+    <div class="summary">
+      <div class="intro">
+        <h1>Heart Risk Estimator</h1>
+        <p>Enter the patient measurements below to calculate the model estimate.</p>
+      </div>
+      <div class="estimate" id="estimate-panel" aria-live="polite">
+        <h2>Model Estimate</h2>
+        <section id="result"><strong class="score">—</strong><p>Submit measurements to calculate.</p></section>
+      </div>
+    </div>
+    <div class="content">
+      <form id="patient-form">
+        <div id="fields" class="grid"></div>
+        <div class="actions"><button type="submit" disabled id="submit">Calculate estimate</button></div>
+      </form>
+      <p id="error" role="alert"></p>
+      <section class="model"><h2>About the model</h2>
+        <p>Held-out test set performance</p><div id="metrics" class="metrics"></div>
+        <p>Educational project only. Results do not establish clinical reliability and are unsuitable for medical decisions.</p>
+      </section>
+    </div>
+  </main>
+  <footer class="footer">
+    <span>Logistic regression · Educational tool</span>
+  </footer>
+</body>
+</html>

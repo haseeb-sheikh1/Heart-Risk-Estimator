@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "functions": {
+    "api/main.py": {"includeFiles": "{artifacts,static}/**"}
+  },
+  "routes": [
+    {"src": "/api/(.*)", "dest": "/api/main.py"},
+    {"src": "/", "dest": "/static/index.html"},
+    {"src": "/static/(.*)", "dest": "/static/$1"}
+  ]
+}
