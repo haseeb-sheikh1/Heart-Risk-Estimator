@@ -73,7 +73,7 @@ Start the application.
 uvicorn api.main:app --reload
 ```
 
-Open http://127.0.0.1:8000
+Open https://heart-risk-estimator-blush.vercel.app/
 
 ## How It Works
 
